@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Executiva de Patrocínio - RickRunner</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Fontes e Estilos Personalizados -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap');
+
+        :root {
+            --color-primary: #0f172a; /* Azul Noite */
+            --color-accent-red: #b91c1c; 
+            --color-accent-yellow: #f7b801;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        .primary-color { color: var(--color-primary); }
+        .primary-bg { background-color: var(--color-primary); }
+        .accent-red { color: var(--color-accent-red); }
+        .accent-yellow { color: var(--color-accent-yellow); }
+
+        /* HEADER ESPORTIVO PREMIUM */
+        .hero-header {
+            background-image: 
+                linear-gradient(to bottom, rgba(0,0,0,0.55), rgba(0,0,0,0.7)),
+                url('/IMG_5502.JPG');
+            background-size: cover;
+            background-position: center;
+            padding: 12rem 0;
+        }
+
+        /* Hover de Cards */
+        .card-shadow {
+            transition: all .35s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+        .card-shadow:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+        }
+
+        /* Botão CTA */
+        .cta-button {
+            background-image: linear-gradient(to right, #ef4444, var(--color-accent-red));
+            transition: .3s;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(185, 28, 28, 0.5);
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- HEADER NOVO -->
+    <header>
+        <div class="hero-header text-white text-center shadow-xl">
+            <h1 class="text-6xl font-extrabold tracking-tight mb-4 drop-shadow-lg">
+                PROPOSTA DE PATROCÍNIO
+            </h1>
+
+            <h2 class="text-3xl font-light mb-6">
+                <span class="accent-yellow font-bold">RICKRUNNERR</span>
+            </h2>
+
+            <!-- FRASE ESPORTIVA DE IMPACTO -->
+            <p class="text-xl sm:text-2xl italic font-medium text-gray-200 max-w-2xl mx-auto">
+                “A performance leva ao pódio. A parceria leva mais longe.”
+            </p>
+
+            <p class="text-lg sm:text-xl mt-2 text-gray-300 font-semibold tracking-wide">
+                Cataguases no peito. Determinação na trilha.
+            </p>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Resumo Executivo -->
+        <section id="resumo" class="mb-16 bg-white rounded-xl card-shadow p-8 border-l-8 border-red-700">
+            <h2 class="text-3xl font-bold primary-color mb-4">Resumo Executivo</h2>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                Esta proposta visa formalizar uma parceria estratégica junto com o atleta Henrique Mendes, atuante em <span class="font-bold">Corrida Rústica</span>. 
+                O objetivo é garantir participação contínua em <span class="accent-red font-bold">eventos de alto nível em 2026</span>, ampliando a visibilidade municipal. 
+                O investimento será aplicado em infraestrutura esportiva, logística e produção de conteúdo, garantindo retorno em mídia, imagem e impacto social.
+            </p>
+        </section>
+
+        <!-- Perfil Profissional -->
+        <section id="sobre" class="mb-16">
+            <h2 class="text-3xl font-bold primary-color mb-6">Perfil Profissional</h2>
+
+            <div class="grid md:grid-cols-3 gap-6 bg-white p-6 rounded-xl card-shadow">
+                
+                <!-- Dados -->
+                <div class="md:col-span-1 border-r border-gray-200 pr-4">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i data-lucide="user" class="accent-red mr-2"></i> Dados Pessoais
+                    </h3>
+                    <p><span class="font-bold">Nome:</span> Henrique Mendes de Sousa Oliveira</p>
+                    <p><span class="font-bold">Modalidade:</span> Corrida Rústica</p>
+                    <p><span class="font-bold">Idade:</span> 24 anos</p>
+                </div>
+
+                <!-- Histórico -->
+                <div class="md:col-span-2">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i data-lucide="history" class="accent-red mr-2"></i> Histórico e Conexão Local
+                    </h3>
+
+                    <p class="text-gray-700 leading-relaxed mb-3">
+                        Minha trajetória iniciou em 2022 com a motivação central de transformar a corrida em um meio de superação pessoal e inspiração para outras pessoas. 
+                        Minha atuação é pautada nos valores de <span class="font-bold">disciplina, integridade e comprometimento com a evolução contínua</span>.
+                    </p>
+
+                    <p class="text-sm italic border-l-4 border-yellow-500 pl-4 py-2 bg-yellow-50/60 rounded">
+                        Sou nascido e criado em Cataguases. Minha base, minhas raízes e minha motivação estão diretamente ligadas ao crescimento desta cidade.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Missão -->
+        <section id="missao" class="mb-16">
+            <h2 class="text-3xl font-bold primary-color mb-6">Missão, Visão e Importância</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="bg-white p-6 rounded-xl card-shadow border-t-4 border-red-700">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-lucide="target" class="accent-yellow mr-2"></i> O Propósito
+                    </h3>
+                    <p><span class="font-bold">Missão:</span> Inspirar a juventude por meio do esporte e representar Cataguases com excelência.</p>
+                    <p class="mt-2"><span class="font-bold">Objetivo:</span> Alcançar pódios nacionais e ampliar ações sociais em novos bairros.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl card-shadow border-t-4 border-red-700">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-lucide="handshake" class="accent-yellow mr-2"></i> Importância do Apoio
+                    </h3>
+                    <p>O patrocínio é fundamental para custear viagens, inscrições, equipamentos e produção de conteúdo profissional.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Impacto Social -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold primary-color mb-6">Contribuições e Impacto Social</h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 text-center rounded-xl card-shadow border-b-4 border-yellow-500">
+                    <i data-lucide="map-pin" class="accent-red h-8 w-8 mx-auto mb-3"></i>
+                    <h3 class="font-bold">Representação Oficial</h3>
+                    <p class="text-gray-600 text-sm">Cataguases presente em competições regionais e nacionais.</p>
+                </div>
+
+                <div class="bg-white p-6 text-center rounded-xl card-shadow border-b-4 border-yellow-500">
+                    <i data-lucide="graduation-cap" class="accent-red h-8 w-8 mx-auto mb-3"></i>
+                    <h3 class="font-bold">Formação e Inspiração</h3>
+                    <p class="text-gray-600 text-sm">Palestras e ações motivacionais para jovens.</p>
+                </div>
+
+                <div class="bg-white p-6 text-center rounded-xl card-shadow border-b-4 border-yellow-500">
+                    <i data-lucide="users" class="accent-red h-8 w-8 mx-auto mb-3"></i>
+                    <h3 class="font-bold">Presença Comunitária</h3>
+                    <p class="text-gray-600 text-sm">Participação em eventos oficiais e locais.</p>
+                </div>
+            </div>
+        </section>
+      
+
+  
+   <!-- Seção de Fotos em Carrossel Maior -->
+<section id="fotos" class="mb-20 px-4 max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-extrabold primary-color tracking-tight mb-6">Galeria de Fotos</h2>
+    <p class="text-gray-600 mb-10 text-lg">Momentos importantes da minha trajetória esportiva.</p>
+
+    <div class="relative w-full overflow-hidden rounded-xl shadow-xl">
+        <!-- Container do Carrossel -->
+        <div class="carousel-track flex transition-transform duration-700 ease-in-out">
+            <img src="/IMG_5504.JPG" alt="Foto 1" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+            <img src="/IMG_1448.JPG" alt="Foto 2" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+            <img src="/IMG_5503.JPG" alt="Foto 3" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+            <img src="/IMG_5501.JPG" alt="Foto 4" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+            <img src="/IMG_5502.JPG" alt="Foto 5" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+            <img src="/IMG_1445.JPG" alt="Foto 6" class="w-full flex-shrink-0 object-contain" style="height: 600px;">
+        </div>
+
+        <!-- Botão Anterior -->
+        <button onclick="prevSlide()" class="absolute top-1/2 left-4 -translate-y-1/2 bg-red-700 text-white p-3 rounded-full shadow-lg hover:bg-red-800 transition z-10">
+            &#10094;
+        </button>
+        <!-- Botão Próximo -->
+        <button onclick="nextSlide()" class="absolute top-1/2 right-4 -translate-y-1/2 bg-red-700 text-white p-3 rounded-full shadow-lg hover:bg-red-800 transition z-10">
+            &#10095;
+        </button>
+
+        <!-- Indicadores de Slide -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+            <span class="dot w-3 h-3 rounded-full bg-gray-300"></span>
+        </div>
+    </div>
+</section>
+
+<script>
+    const track = document.querySelector('.carousel-track');
+    const slides = document.querySelectorAll('.carousel-track img');
+    const dots = document.querySelectorAll('.dot');
+    let currentIndex = 0;
+    const totalSlides = slides.length;
+
+    function updateDots() {
+        dots.forEach((dot, i) => dot.classList.toggle('bg-red-700', i === currentIndex));
+        dots.forEach((dot, i) => dot.classList.toggle('bg-gray-300', i !== currentIndex));
+    }
+
+    function showSlide(index) {
+        track.style.transform = 'translateX(' + (-index * 100) + '%)';
+        currentIndex = index;
+        updateDots();
+    }
+
+    function nextSlide() {
+        showSlide((currentIndex + 1) % totalSlides);
+    }
+
+    function prevSlide() {
+        showSlide((currentIndex - 1 + totalSlides) % totalSlides);
+    }
+
+    // Autoplay suave
+    setInterval(nextSlide, 4000);
+
+    // Inicializa
+    showSlide(currentIndex);
+</script>
+
+
+
+
+    </div>
+</section>
+
+
+    </div>
+</section>
+
+    </div>
+</section>
+
+    </div>
+</section>
+
+
+        <!-- CONTATOS -->
+        <section id="contato" class="primary-bg text-white p-10 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-6">Contatos</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div>
+                    <p><span class="font-bold accent-yellow">Telefone:</span> (32) 99950-3922</p>
+                    <p><span class="font-bold accent-yellow">E-mail:</span> rickrunnerr@gmail.com</p>
+                    <p><span class="font-bold accent-yellow">Instagram:</span> @rickrunnerr</p>
+                </div>
+
+                <div class="flex flex-col items-end justify-center">
+                    <a href="mailto:rickrunnerr@gmail.com" class="cta-button py-3 px-10 rounded-full text-white font-bold text-lg shadow-xl uppercase">
+                        Se treinar, fica bom!
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
